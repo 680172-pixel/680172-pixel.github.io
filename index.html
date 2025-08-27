@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ร้านที่มีบาร์สวยๆ</title>
+  <style>
+    body {
+      font-family: "Prompt", sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #111;
+      color: #f8f8f8;
+    }
+    header {
+      background: linear-gradient(90deg, #ff6f61, #ff9966);
+      text-align: center;
+      padding: 2rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    nav {
+      background: #222;
+      padding: 0.5rem;
+      text-align: center;
+    }
+    nav a {
+      color: #f8f8f8;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #ff9966;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.7);
+      font-size: 2rem;
+      font-weight: bold;
+    }
+    .content {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    .content h2 {
+      color: #ff9966;
+      margin-bottom: 1rem;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #222;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ร้านที่มีบาร์สวยๆ</h1>
+    <p>บรรยากาศหรูหรา ดนตรีเพราะ เหมาะกับการสังสรรค์</p>
+  </header>
+
+  <nav>
+    <a href="#">หน้าแรก</a>
+    <a href="#">เมนูเครื่องดื่ม</a>
+    <a href="#">โปรโมชั่น</a>
+    <a href="#">ติดต่อเรา</a>
+  </nav>
+
+  <div class="hero">
+    ✨ บาร์สวยที่สุดในเมือง ✨
+  </div>
+
+  <section class="content">
+    <h2>บรรยากาศร้าน</h2>
+    <p>
+      ร้านของเราตกแต่งสไตล์โมเดิร์นลักซ์ชัวรี มีมุมบาร์ที่สวยงาม
+      เหมาะสำหรับการพบปะ พักผ่อน หรือดื่มด่ำกับค็อกเทลแก้วโปรด
+    </p>
+
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1551024709-8f23befc6cf7?auto=format&fit=crop&w=800&q=80" alt="บาร์สวยๆ">
+      <img src="https://images.unsplash.com/photo-1541542684-4f0b0c6469c3?auto=format&fit=crop&w=800&q=80" alt="ค็อกเทล">
+      <img src="https://images.unsplash.com/photo-1509223197845-458d87318791?auto=format&fit=crop&w=800&q=80" alt="บรรยากาศร้าน">
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 ร้านที่มีบาร์สวยๆ - All Rights Reserved</p>
+  </footer>
+</body>
+</html>
